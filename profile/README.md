@@ -1,7 +1,7 @@
 <!-- Arcvance Technologies | Official GitHub Organization Profile -->
 
 <p align="center">
-  <img src="images/arcvance-banner.png" width="100%" alt="Arcvance Technologies">
+  <img src="https://raw.githubusercontent.com/Arcvance-Technologies/.github/main/images/arcvance-banner.png" width="100%" alt="Arcvance Technologies">
 </p>
 
 <h3 align="center">Building Digital Experiences. Advancing Businesses.</h3>
